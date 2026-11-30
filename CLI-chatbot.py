@@ -1,6 +1,4 @@
-import ollama
 import json
-import os
 from Response import response ,history ,system_prompt
 
 
