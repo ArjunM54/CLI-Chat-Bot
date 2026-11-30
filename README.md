@@ -135,4 +135,4 @@ GitHub: https://github.com/ArjunM54
 
 Here is a preview of my CLI AI Chatbot running locally:
 
-![CLI Chatbot Demo](images/chatbot-demo.png)
+![CLI Chatbot Demo](images/output.png)
