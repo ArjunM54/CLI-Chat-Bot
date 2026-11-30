@@ -131,3 +131,8 @@ GitHub: https://github.com/ArjunM54
 ---
 
 ⭐ If you find this project interesting, feel free to star the repository!
+## 📸 Project Demo
+
+Here is a preview of my CLI AI Chatbot running locally:
+
+![CLI Chatbot Demo](images/chatbot-demo.png)
